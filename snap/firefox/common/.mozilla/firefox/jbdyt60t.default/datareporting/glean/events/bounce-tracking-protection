@@ -1,0 +1,1 @@
+{"timestamp":19886911,"category":"bounce.tracking.protection","name":"purge_action","extra":{"is_dry_run":"true","require_stateful_bounces":"false","success":"true","bounce_time":"1763643138","site_host":"localhost","glean_timestamp":"1763659755697"}}

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="firefox_firefox.desktop" score="34" last-seen="1763645091"/>
+    <application id="org.gnome.Terminal.desktop" score="855" last-seen="1764144179"/>
+    <application id="apport-gtk.desktop" score="6" last-seen="1764144127"/>
+    <application id="update-manager.desktop" score="2" last-seen="1763643624"/>
+  </context>
+</application-state>

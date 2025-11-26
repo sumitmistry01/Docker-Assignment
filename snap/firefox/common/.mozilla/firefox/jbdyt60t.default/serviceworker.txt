@@ -1,0 +1,13 @@
+9
+^partitionKey=%28https%2Cdocker.com%29
+https://www.googletagmanager.com/static/service_worker
+https://www.googletagmanager.com/static/service_worker/5940/sw.js?origin=https%3A%2F%2Fdocs.docker.com
+false
+{df061e4d-bda0-4934-9d8e-22e4b56bb774}
+1
+1758559596520407
+1758559596528892
+1758559596297169
+0
+true
+#
